@@ -1,14 +1,14 @@
 {
   "dataset": "alertas_idd",
   "kind": "vector",
-  "updated_at": "2026-11-28T19:00:45+00:00",
+  "updated_at": "2026-11-29T19:15:11+00:00",
   "files": {
-    "geojson": "data_lake/alertas_idd/dt=2026-11-28/alertas_idd.geojson",
-    "parquet": "data_lake/alertas_idd/dt=2026-11-28/alertas_idd.parquet"
+    "geojson": "data_lake/alertas_idd/dt=2026-11-29/alertas_idd.geojson",
+    "parquet": "data_lake/alertas_idd/dt=2026-11-29/alertas_idd.parquet"
   },
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Alertas__IDD/MapServer/1",
   "descripcion": "Alertas por deslizamientos (municipio)",
   "n_features": 1121,
-  "content_hash": "c4ef701791ece44e2103f386673de5d0ca87781419b649a19d28005118e6cf0e",
+  "content_hash": "9168a128b49446f02ae7ff28582c76d5c169d27a895cf055bb5d1d021e40b943",
   "geometry_type": "esriGeometryPolygon"
 }
