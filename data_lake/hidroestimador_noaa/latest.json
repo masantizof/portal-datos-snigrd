@@ -1,10 +1,10 @@
 {
   "dataset": "hidroestimador_noaa",
   "kind": "raster",
-  "updated_at": "2026-11-28T19:15:43+00:00",
+  "updated_at": "2026-12-05T01:04:18+00:00",
   "files": {
-    "png": "data_lake/hidroestimador_noaa/dt=2026-11-28/hidroestimador_noaa.png",
-    "legend": "data_lake/hidroestimador_noaa/dt=2026-11-28/hidroestimador_noaa_legend.json"
+    "png": "data_lake/hidroestimador_noaa/dt=2026-12-05/hidroestimador_noaa.png",
+    "legend": "data_lake/hidroestimador_noaa/dt=2026-12-05/hidroestimador_noaa_legend.json"
   },
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Precipitacion__Acumulada/MapServer/export",
   "descripcion": "Hidroestimador satelital NOAA",
@@ -18,5 +18,5 @@
       -66.0
     ]
   ],
-  "content_hash": "5c9db85aec8cf004553a0fba528fa4edb2efe24b22f8d1b6630b438ff6b93588"
+  "content_hash": "4fe08226f5f1e1e139cc4b5ea604f26f262412445384282c489a45d039bfb054"
 }
