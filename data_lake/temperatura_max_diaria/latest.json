@@ -1,14 +1,14 @@
 {
   "dataset": "temperatura_max_diaria",
   "kind": "vector",
-  "updated_at": "2026-12-05T21:16:45+00:00",
+  "updated_at": "2026-12-06T19:11:28+00:00",
   "files": {
-    "geojson": "data_lake/temperatura_max_diaria/dt=2026-12-05/temperatura_max_diaria.geojson",
-    "parquet": "data_lake/temperatura_max_diaria/dt=2026-12-05/temperatura_max_diaria.parquet"
+    "geojson": "data_lake/temperatura_max_diaria/dt=2026-12-06/temperatura_max_diaria.geojson",
+    "parquet": "data_lake/temperatura_max_diaria/dt=2026-12-06/temperatura_max_diaria.parquet"
   },
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Datos_TMaxima/MapServer/0",
   "descripcion": "Temperatura máxima diaria por estación",
-  "n_features": 139,
-  "content_hash": "b20daa3a5abe9d3314ada365f41d9a5f489bcca6ff0f6ae4866dc155973e821e",
+  "n_features": 137,
+  "content_hash": "231fc468841fbbc62a1edfbfaf37297286916a064317feff8e7b822bb0dfdacf",
   "geometry_type": "esriGeometryPoint"
 }
