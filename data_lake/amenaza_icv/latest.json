@@ -1,7 +1,7 @@
 {
   "dataset": "amenaza_icv",
   "kind": "raster",
-  "updated_at": "2026-12-08T04:40:00+00:00",
+  "updated_at": "2026-12-08T22:44:16+00:00",
   "files": {
     "png": "data_lake/amenaza_icv/dt=2026-12-08/amenaza_icv.png",
     "legend": "data_lake/amenaza_icv/dt=2026-12-08/amenaza_icv_legend.json"
@@ -18,5 +18,5 @@
       -66.0
     ]
   ],
-  "content_hash": "1bbaa64bdb7b87c6d6ebd4159200d1b4b122bb3b1e51db6c49a455a298fdca5b"
+  "content_hash": "e157e4656b7413a95a46b4877d59e892d822d6a305e0bd05ef6887a8f3241411"
 }
