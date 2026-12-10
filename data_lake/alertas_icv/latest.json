@@ -1,7 +1,7 @@
 {
   "dataset": "alertas_icv",
   "kind": "vector",
-  "updated_at": "2026-12-10T01:40:30+00:00",
+  "updated_at": "2026-12-10T18:14:45+00:00",
   "files": {
     "geojson": "data_lake/alertas_icv/dt=2026-12-10/alertas_icv.geojson",
     "parquet": "data_lake/alertas_icv/dt=2026-12-10/alertas_icv.parquet"
@@ -9,6 +9,6 @@
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Alertas_ICV/MapServer/2",
   "descripcion": "Alertas por incendios cobertura vegetal",
   "n_features": 1121,
-  "content_hash": "568cdfbca0443139c7c76922ff5f28f251359ad9b25d6fe14733621e935296ec",
+  "content_hash": "3fb0df042dd169eaabfc8ce4b42666e4cc30dfd8e5be61b04f886dfdbdec4942",
   "geometry_type": "esriGeometryPolygon"
 }
