@@ -1,10 +1,10 @@
 {
   "dataset": "amenaza_icv",
   "kind": "raster",
-  "updated_at": "2026-12-15T08:50:59+00:00",
+  "updated_at": "2026-12-16T05:21:52+00:00",
   "files": {
-    "png": "data_lake/amenaza_icv/dt=2026-12-15/amenaza_icv.png",
-    "legend": "data_lake/amenaza_icv/dt=2026-12-15/amenaza_icv_legend.json"
+    "png": "data_lake/amenaza_icv/dt=2026-12-16/amenaza_icv.png",
+    "legend": "data_lake/amenaza_icv/dt=2026-12-16/amenaza_icv_legend.json"
   },
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Alertas_ICV/MapServer/export",
   "descripcion": "Amenaza por incendios (tipo por verificar)",
@@ -18,5 +18,5 @@
       -66.0
     ]
   ],
-  "content_hash": "4a27df6d143dc3a5d7aa0c642aef405ed06fa8b91b5f4ed4197af279ba3816b3"
+  "content_hash": "16c93981556a312b163701df18db76beae81bdfeb67f5866d5bda9f97f5add91"
 }
