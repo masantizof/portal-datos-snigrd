@@ -1,14 +1,14 @@
 {
   "dataset": "precipitacion_diaria",
   "kind": "vector",
-  "updated_at": "2026-12-21T20:12:08+00:00",
+  "updated_at": "2026-12-22T22:54:17+00:00",
   "files": {
-    "geojson": "data_lake/precipitacion_diaria/dt=2026-12-21/precipitacion_diaria.geojson",
-    "parquet": "data_lake/precipitacion_diaria/dt=2026-12-21/precipitacion_diaria.parquet"
+    "geojson": "data_lake/precipitacion_diaria/dt=2026-12-22/precipitacion_diaria.geojson",
+    "parquet": "data_lake/precipitacion_diaria/dt=2026-12-22/precipitacion_diaria.parquet"
   },
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Datos_Precipitacion/MapServer/0",
   "descripcion": "Precipitación diaria por estación",
   "n_features": 635,
-  "content_hash": "d2bd8f9e1e7692721469eaa572a8dc8364bef7225f40f66e2ea94e5b387eb5c9",
+  "content_hash": "e0104316374cbfa1df11bbee7ab035bbc36b5786ba522999edb70d02cd2d1098",
   "geometry_type": "esriGeometryPoint"
 }
