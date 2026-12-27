@@ -1,14 +1,14 @@
 {
   "dataset": "alertas_hidrologicas",
   "kind": "vector",
-  "updated_at": "2026-12-26T20:47:32+00:00",
+  "updated_at": "2026-12-27T22:00:22+00:00",
   "files": {
-    "geojson": "data_lake/alertas_hidrologicas/dt=2026-12-26/alertas_hidrologicas.geojson",
-    "parquet": "data_lake/alertas_hidrologicas/dt=2026-12-26/alertas_hidrologicas.parquet"
+    "geojson": "data_lake/alertas_hidrologicas/dt=2026-12-27/alertas_hidrologicas.geojson",
+    "parquet": "data_lake/alertas_hidrologicas/dt=2026-12-27/alertas_hidrologicas.parquet"
   },
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Alertas_Hidrologicas/MapServer/2",
   "descripcion": "Alertas hidrológicas vigentes",
-  "n_features": 27,
-  "content_hash": "4860762c17e648480608653b66ddfcaa5e3a5951735647e270ad65db22f1b834",
+  "n_features": 30,
+  "content_hash": "ca17850caf4f9617d8074b75de04d6df5fa644402367102c9df7b5ba03d42e84",
   "geometry_type": "esriGeometryPolygon"
 }
