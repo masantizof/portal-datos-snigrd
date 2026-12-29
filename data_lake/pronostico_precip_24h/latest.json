@@ -1,10 +1,10 @@
 {
   "dataset": "pronostico_precip_24h",
   "kind": "raster",
-  "updated_at": "2026-12-27T00:55:55+00:00",
+  "updated_at": "2026-12-29T18:55:51+00:00",
   "files": {
-    "png": "data_lake/pronostico_precip_24h/dt=2026-12-27/pronostico_precip_24h.png",
-    "legend": "data_lake/pronostico_precip_24h/dt=2026-12-27/pronostico_precip_24h_legend.json"
+    "png": "data_lake/pronostico_precip_24h/dt=2026-12-29/pronostico_precip_24h.png",
+    "legend": "data_lake/pronostico_precip_24h/dt=2026-12-29/pronostico_precip_24h_legend.json"
   },
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Pronostico_24_horas/MapServer/export",
   "descripcion": "Pronóstico precipitación 24h",
@@ -18,5 +18,5 @@
       -66.0
     ]
   ],
-  "content_hash": "36187a5a455279703617c0eee53e5c16d3634bb59ac97595a6e285729f010d23"
+  "content_hash": "f3c286cf85cadba25c2136f4e67c24ecbb77d12ec9520f4853c6ba0b685acc76"
 }
