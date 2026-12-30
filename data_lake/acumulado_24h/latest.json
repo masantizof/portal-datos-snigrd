@@ -1,10 +1,10 @@
 {
   "dataset": "acumulado_24h",
   "kind": "raster",
-  "updated_at": "2026-12-29T18:55:51+00:00",
+  "updated_at": "2026-12-30T18:35:58+00:00",
   "files": {
-    "png": "data_lake/acumulado_24h/dt=2026-12-29/acumulado_24h.png",
-    "legend": "data_lake/acumulado_24h/dt=2026-12-29/acumulado_24h_legend.json"
+    "png": "data_lake/acumulado_24h/dt=2026-12-30/acumulado_24h.png",
+    "legend": "data_lake/acumulado_24h/dt=2026-12-30/acumulado_24h_legend.json"
   },
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Precipitacion__Acumulada/MapServer/export",
   "descripcion": "Precipitación acumulada 24h",
@@ -18,5 +18,5 @@
       -66.0
     ]
   ],
-  "content_hash": "95d09166afa943594751ce3836f9e511f651059de6b9e7a333d3619935ec8ddc"
+  "content_hash": "318e332d1e9ac08f3fbf5b53ed0bb35dccc1138a2f4c200e2748acd76334ebfd"
 }
