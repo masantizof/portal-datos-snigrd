@@ -1,74 +1,74 @@
 {
   "dataset": "indice_calor",
   "kind": "alerta_diaria",
-  "updated_at": "2026-12-30T18:36:41+00:00",
+  "updated_at": "2026-12-31T18:49:38+00:00",
   "files": {
-    "excel/PronosticoMunicipal_IC_Rothfusz_MaxDominio.xlsx": "data_lake/indice_calor/dt=2026-12-30/excel/PronosticoMunicipal_IC_Rothfusz_MaxDominio.xlsx",
-    "mapas/DiaPronostico1_20261230_MapaNacional.png": "data_lake/indice_calor/dt=2026-12-30/mapas/DiaPronostico1_20261230_MapaNacional.png",
-    "mapas/DiaPronostico2_20261231_MapaNacional.png": "data_lake/indice_calor/dt=2026-12-30/mapas/DiaPronostico2_20261231_MapaNacional.png",
-    "mapas/DiaPronostico3_20270101_MapaNacional.png": "data_lake/indice_calor/dt=2026-12-30/mapas/DiaPronostico3_20270101_MapaNacional.png",
-    "shape/DiaPronostico1_20261230_IndiceCalor.cpg": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico1_20261230_IndiceCalor.cpg",
-    "shape/DiaPronostico1_20261230_IndiceCalor.dbf": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico1_20261230_IndiceCalor.dbf",
-    "shape/DiaPronostico1_20261230_IndiceCalor.prj": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico1_20261230_IndiceCalor.prj",
-    "shape/DiaPronostico1_20261230_IndiceCalor.shx": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico1_20261230_IndiceCalor.shx",
-    "shape/DiaPronostico1_20261230_Resumen.cpg": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico1_20261230_Resumen.cpg",
-    "shape/DiaPronostico1_20261230_Resumen.dbf": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico1_20261230_Resumen.dbf",
-    "shape/DiaPronostico1_20261230_Resumen.prj": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico1_20261230_Resumen.prj",
-    "shape/DiaPronostico1_20261230_Resumen.shx": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico1_20261230_Resumen.shx",
-    "shape/DiaPronostico2_20261231_IndiceCalor.cpg": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico2_20261231_IndiceCalor.cpg",
-    "shape/DiaPronostico2_20261231_IndiceCalor.dbf": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico2_20261231_IndiceCalor.dbf",
-    "shape/DiaPronostico2_20261231_IndiceCalor.prj": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico2_20261231_IndiceCalor.prj",
-    "shape/DiaPronostico2_20261231_IndiceCalor.shx": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico2_20261231_IndiceCalor.shx",
-    "shape/DiaPronostico2_20261231_Resumen.cpg": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico2_20261231_Resumen.cpg",
-    "shape/DiaPronostico2_20261231_Resumen.dbf": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico2_20261231_Resumen.dbf",
-    "shape/DiaPronostico2_20261231_Resumen.prj": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico2_20261231_Resumen.prj",
-    "shape/DiaPronostico2_20261231_Resumen.shx": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico2_20261231_Resumen.shx",
-    "shape/DiaPronostico3_20270101_IndiceCalor.cpg": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico3_20270101_IndiceCalor.cpg",
-    "shape/DiaPronostico3_20270101_IndiceCalor.dbf": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico3_20270101_IndiceCalor.dbf",
-    "shape/DiaPronostico3_20270101_IndiceCalor.prj": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico3_20270101_IndiceCalor.prj",
-    "shape/DiaPronostico3_20270101_IndiceCalor.shx": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico3_20270101_IndiceCalor.shx",
-    "shape/DiaPronostico3_20270101_Resumen.cpg": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico3_20270101_Resumen.cpg",
-    "shape/DiaPronostico3_20270101_Resumen.dbf": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico3_20270101_Resumen.dbf",
-    "shape/DiaPronostico3_20270101_Resumen.prj": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico3_20270101_Resumen.prj",
-    "shape/DiaPronostico3_20270101_Resumen.shx": "data_lake/indice_calor/dt=2026-12-30/shape/DiaPronostico3_20270101_Resumen.shx",
-    "txt/DiaPronostico1_20261230_AlertaAmarilla.txt": "data_lake/indice_calor/dt=2026-12-30/txt/DiaPronostico1_20261230_AlertaAmarilla.txt",
-    "txt/DiaPronostico1_20261230_AlertaNaranja.txt": "data_lake/indice_calor/dt=2026-12-30/txt/DiaPronostico1_20261230_AlertaNaranja.txt",
-    "txt/DiaPronostico1_20261230_AlertaRoja.txt": "data_lake/indice_calor/dt=2026-12-30/txt/DiaPronostico1_20261230_AlertaRoja.txt",
-    "txt/DiaPronostico2_20261231_AlertaAmarilla.txt": "data_lake/indice_calor/dt=2026-12-30/txt/DiaPronostico2_20261231_AlertaAmarilla.txt",
-    "txt/DiaPronostico2_20261231_AlertaNaranja.txt": "data_lake/indice_calor/dt=2026-12-30/txt/DiaPronostico2_20261231_AlertaNaranja.txt",
-    "txt/DiaPronostico2_20261231_AlertaRoja.txt": "data_lake/indice_calor/dt=2026-12-30/txt/DiaPronostico2_20261231_AlertaRoja.txt",
-    "txt/DiaPronostico3_20270101_AlertaAmarilla.txt": "data_lake/indice_calor/dt=2026-12-30/txt/DiaPronostico3_20270101_AlertaAmarilla.txt",
-    "txt/DiaPronostico3_20270101_AlertaNaranja.txt": "data_lake/indice_calor/dt=2026-12-30/txt/DiaPronostico3_20270101_AlertaNaranja.txt",
-    "txt/DiaPronostico3_20270101_AlertaRoja.txt": "data_lake/indice_calor/dt=2026-12-30/txt/DiaPronostico3_20270101_AlertaRoja.txt"
+    "excel/PronosticoMunicipal_IC_Rothfusz_MaxDominio.xlsx": "data_lake/indice_calor/dt=2026-12-31/excel/PronosticoMunicipal_IC_Rothfusz_MaxDominio.xlsx",
+    "mapas/DiaPronostico1_20261231_MapaNacional.png": "data_lake/indice_calor/dt=2026-12-31/mapas/DiaPronostico1_20261231_MapaNacional.png",
+    "mapas/DiaPronostico2_20270101_MapaNacional.png": "data_lake/indice_calor/dt=2026-12-31/mapas/DiaPronostico2_20270101_MapaNacional.png",
+    "mapas/DiaPronostico3_20270102_MapaNacional.png": "data_lake/indice_calor/dt=2026-12-31/mapas/DiaPronostico3_20270102_MapaNacional.png",
+    "shape/DiaPronostico1_20261231_IndiceCalor.cpg": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico1_20261231_IndiceCalor.cpg",
+    "shape/DiaPronostico1_20261231_IndiceCalor.dbf": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico1_20261231_IndiceCalor.dbf",
+    "shape/DiaPronostico1_20261231_IndiceCalor.prj": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico1_20261231_IndiceCalor.prj",
+    "shape/DiaPronostico1_20261231_IndiceCalor.shx": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico1_20261231_IndiceCalor.shx",
+    "shape/DiaPronostico1_20261231_Resumen.cpg": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico1_20261231_Resumen.cpg",
+    "shape/DiaPronostico1_20261231_Resumen.dbf": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico1_20261231_Resumen.dbf",
+    "shape/DiaPronostico1_20261231_Resumen.prj": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico1_20261231_Resumen.prj",
+    "shape/DiaPronostico1_20261231_Resumen.shx": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico1_20261231_Resumen.shx",
+    "shape/DiaPronostico2_20270101_IndiceCalor.cpg": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico2_20270101_IndiceCalor.cpg",
+    "shape/DiaPronostico2_20270101_IndiceCalor.dbf": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico2_20270101_IndiceCalor.dbf",
+    "shape/DiaPronostico2_20270101_IndiceCalor.prj": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico2_20270101_IndiceCalor.prj",
+    "shape/DiaPronostico2_20270101_IndiceCalor.shx": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico2_20270101_IndiceCalor.shx",
+    "shape/DiaPronostico2_20270101_Resumen.cpg": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico2_20270101_Resumen.cpg",
+    "shape/DiaPronostico2_20270101_Resumen.dbf": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico2_20270101_Resumen.dbf",
+    "shape/DiaPronostico2_20270101_Resumen.prj": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico2_20270101_Resumen.prj",
+    "shape/DiaPronostico2_20270101_Resumen.shx": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico2_20270101_Resumen.shx",
+    "shape/DiaPronostico3_20270102_IndiceCalor.cpg": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico3_20270102_IndiceCalor.cpg",
+    "shape/DiaPronostico3_20270102_IndiceCalor.dbf": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico3_20270102_IndiceCalor.dbf",
+    "shape/DiaPronostico3_20270102_IndiceCalor.prj": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico3_20270102_IndiceCalor.prj",
+    "shape/DiaPronostico3_20270102_IndiceCalor.shx": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico3_20270102_IndiceCalor.shx",
+    "shape/DiaPronostico3_20270102_Resumen.cpg": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico3_20270102_Resumen.cpg",
+    "shape/DiaPronostico3_20270102_Resumen.dbf": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico3_20270102_Resumen.dbf",
+    "shape/DiaPronostico3_20270102_Resumen.prj": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico3_20270102_Resumen.prj",
+    "shape/DiaPronostico3_20270102_Resumen.shx": "data_lake/indice_calor/dt=2026-12-31/shape/DiaPronostico3_20270102_Resumen.shx",
+    "txt/DiaPronostico1_20261231_AlertaAmarilla.txt": "data_lake/indice_calor/dt=2026-12-31/txt/DiaPronostico1_20261231_AlertaAmarilla.txt",
+    "txt/DiaPronostico1_20261231_AlertaNaranja.txt": "data_lake/indice_calor/dt=2026-12-31/txt/DiaPronostico1_20261231_AlertaNaranja.txt",
+    "txt/DiaPronostico1_20261231_AlertaRoja.txt": "data_lake/indice_calor/dt=2026-12-31/txt/DiaPronostico1_20261231_AlertaRoja.txt",
+    "txt/DiaPronostico2_20270101_AlertaAmarilla.txt": "data_lake/indice_calor/dt=2026-12-31/txt/DiaPronostico2_20270101_AlertaAmarilla.txt",
+    "txt/DiaPronostico2_20270101_AlertaNaranja.txt": "data_lake/indice_calor/dt=2026-12-31/txt/DiaPronostico2_20270101_AlertaNaranja.txt",
+    "txt/DiaPronostico2_20270101_AlertaRoja.txt": "data_lake/indice_calor/dt=2026-12-31/txt/DiaPronostico2_20270101_AlertaRoja.txt",
+    "txt/DiaPronostico3_20270102_AlertaAmarilla.txt": "data_lake/indice_calor/dt=2026-12-31/txt/DiaPronostico3_20270102_AlertaAmarilla.txt",
+    "txt/DiaPronostico3_20270102_AlertaNaranja.txt": "data_lake/indice_calor/dt=2026-12-31/txt/DiaPronostico3_20270102_AlertaNaranja.txt",
+    "txt/DiaPronostico3_20270102_AlertaRoja.txt": "data_lake/indice_calor/dt=2026-12-31/txt/DiaPronostico3_20270102_AlertaRoja.txt"
   },
-  "source_url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261230/",
+  "source_url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261231/",
   "categoria": "IndiceCalor",
-  "fecha": "20261230",
+  "fecha": "20261231",
   "n_archivos": 37,
   "omitidos": [
     {
-      "archivo": "shape/DiaPronostico1_20261230_IndiceCalor.shp",
-      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261230/shape/DiaPronostico1_20261230_IndiceCalor.shp"
+      "archivo": "shape/DiaPronostico1_20261231_IndiceCalor.shp",
+      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261231/shape/DiaPronostico1_20261231_IndiceCalor.shp"
     },
     {
-      "archivo": "shape/DiaPronostico1_20261230_Resumen.shp",
-      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261230/shape/DiaPronostico1_20261230_Resumen.shp"
+      "archivo": "shape/DiaPronostico1_20261231_Resumen.shp",
+      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261231/shape/DiaPronostico1_20261231_Resumen.shp"
     },
     {
-      "archivo": "shape/DiaPronostico2_20261231_IndiceCalor.shp",
-      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261230/shape/DiaPronostico2_20261231_IndiceCalor.shp"
+      "archivo": "shape/DiaPronostico2_20270101_IndiceCalor.shp",
+      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261231/shape/DiaPronostico2_20270101_IndiceCalor.shp"
     },
     {
-      "archivo": "shape/DiaPronostico2_20261231_Resumen.shp",
-      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261230/shape/DiaPronostico2_20261231_Resumen.shp"
+      "archivo": "shape/DiaPronostico2_20270101_Resumen.shp",
+      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261231/shape/DiaPronostico2_20270101_Resumen.shp"
     },
     {
-      "archivo": "shape/DiaPronostico3_20270101_IndiceCalor.shp",
-      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261230/shape/DiaPronostico3_20270101_IndiceCalor.shp"
+      "archivo": "shape/DiaPronostico3_20270102_IndiceCalor.shp",
+      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261231/shape/DiaPronostico3_20270102_IndiceCalor.shp"
     },
     {
-      "archivo": "shape/DiaPronostico3_20270101_Resumen.shp",
-      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261230/shape/DiaPronostico3_20270101_Resumen.shp"
+      "archivo": "shape/DiaPronostico3_20270102_Resumen.shp",
+      "url": "https://bart.ideam.gov.co/ospa/Alertas/IndiceCalor/20261231/shape/DiaPronostico3_20270102_Resumen.shp"
     }
   ],
   "note": "Última fecha con datos publicados en IndiceCalor/ (BART/IDEAM). El histórico completo no se replica, sólo se consulta la fecha vigente. 6 archivo(s) omitido(s) por superar 60MB (ver 'omitidos')."
