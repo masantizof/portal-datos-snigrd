@@ -1,10 +1,10 @@
 {
   "dataset": "amenaza_idd",
   "kind": "raster",
-  "updated_at": "2026-12-31T18:49:12+00:00",
+  "updated_at": "2027-01-01T19:02:37+00:00",
   "files": {
-    "png": "data_lake/amenaza_idd/dt=2026-12-31/amenaza_idd.png",
-    "legend": "data_lake/amenaza_idd/dt=2026-12-31/amenaza_idd_legend.json"
+    "png": "data_lake/amenaza_idd/dt=2027-01-01/amenaza_idd.png",
+    "legend": "data_lake/amenaza_idd/dt=2027-01-01/amenaza_idd_legend.json"
   },
   "source_url": "https://visualizador.ideam.gov.co/gisserver/rest/services/StoryMaps_IDA/Alertas__IDD/MapServer/export",
   "descripcion": "Amenaza por deslizamientos (tipo por verificar)",
@@ -18,5 +18,5 @@
       -66.0
     ]
   ],
-  "content_hash": "2b5594b2cf452f20c15b6510818e2e12035845ee8278bcd3c1b64432e70cd441"
+  "content_hash": "505f63fec4d0b98b31d6fc5921461cbbe42417f0e3791c950680548798677ed0"
 }
